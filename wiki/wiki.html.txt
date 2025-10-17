@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki | Grow A Garden</title>
+  <link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+  <header>
+    <h1>📗 Grow A Garden Wiki</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../shop/shop.html">Shop</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wiki">
+      <h2>🌱 Seeds</h2>
+      <ul>
+        <li>Sunflower: Grows in sunny areas. Price 50 coins.</li>
+        <li>Mint: Refreshing and grows fast. Price 30 coins.</li>
+        <li>Rose: Rare flower with beautiful color. Price 100 coins.</li>
+      </ul>
+
+      <h2>🪴 Tools</h2>
+      <ul>
+        <li>Watering Can – Helps plants grow faster.</li>
+        <li>Fertilizer – Increases growth rate by 25%.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Grow A Garden Wiki</p>
+  </footer>
+
+  <script src="wiki.js"></script>
+</body>
+</html>

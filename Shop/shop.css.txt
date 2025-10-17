@@ -1,0 +1,36 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #004d00, #00b36b);
+  color: white;
+  text-align: center;
+}
+
+.shop-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 40px;
+}
+
+.item {
+  background: rgba(0, 0, 0, 0.3);
+  margin: 10px;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px cyan;
+}
+
+button {
+  margin-top: 10px;
+  background: cyan;
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: white;
+}

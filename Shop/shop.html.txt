@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seed Shop | Grow A Garden</title>
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+  <header>
+    <h1>🪴 Seed Shop</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../wiki/wiki.html">Wiki</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="shop-grid">
+      <div class="item">
+        <h3>🌻 Sunflower Seed</h3>
+        <p>Price: 50 Coins</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="item">
+        <h3>🌿 Mint Seed</h3>
+        <p>Price: 30 Coins</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="item">
+        <h3>🌹 Rose Seed</h3>
+        <p>Price: 100 Coins</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Grow A Garden Shop</p>
+  </footer>
+
+  <script src="shop.js"></script>
+</body>
+</html>

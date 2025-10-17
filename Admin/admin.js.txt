@@ -1,0 +1,14 @@
+const form = document.getElementById("addItemForm");
+const list = document.getElementById("itemList");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("itemName").value;
+  const price = document.getElementById("itemPrice").value;
+
+  const li = document.createElement("li");
+  li.textContent = `${name} - ${price} Coins`;
+  list.appendChild(li);
+
+  form.reset();
+});
