@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seeds - Grow A Garden Wiki</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <h1>Seeds</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="gears.html">Gears</a>
+      <a href="eggs.html">Eggs</a>
+      <a href="pets.html">Pets</a>
+    </nav>
+  </header>
+
+  <section class="list-page">
+    <h2>All Seeds</h2>
+    <ul class="item-list">
+      <li><a href="seeds/seed1.html">Sunflower Seed</a></li>
+      <li><a href="seeds/seed2.html">Rose Seed</a></li>
+      <li><a href="seeds/seed3.html">Tulip Seed</a></li>
+    </ul>
+  </section>
+
+  <div id="cmd-console" class="cmd-hidden">
+    <div id="cmd-output"></div>
+    <input type="text" id="cmd-input" placeholder="Enter command...">
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/cmdSystem.js"></script>
+</body>
+</html>

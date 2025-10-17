@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grow A Garden Wiki</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <h1>Grow A Garden Wiki</h1>
+    <nav>
+      <a href="seeds.html">Seeds</a>
+      <a href="gears.html">Gears</a>
+      <a href="eggs.html">Eggs</a>
+      <a href="pets.html">Pets</a>
+    </nav>
+  </header>
+
+  <section class="home-desc">
+    <p>Welcome to the Grow A Garden Wiki! Explore all Seeds, Gears, Eggs, and Pets in the game.</p>
+  </section>
+
+  <section class="quick-links">
+    <a href="seeds.html" class="btn">Seeds</a>
+    <a href="gears.html" class="btn">Gears</a>
+    <a href="eggs.html" class="btn">Eggs</a>
+    <a href="pets.html" class="btn">Pets</a>
+  </section>
+
+  <!-- F2 Command System -->
+  <div id="cmd-console" class="cmd-hidden">
+    <div id="cmd-output"></div>
+    <input type="text" id="cmd-input" placeholder="Enter command...">
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/cmdSystem.js"></script>
+</body>
+</html>
